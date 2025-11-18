@@ -1,0 +1,113 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 1000
+>>
+stream
+BT
+/F1 12 Tf
+50 750 Td
+(INFORME FINAL DE PRACTICA PRE-PROFESIONAL) Tj
+0 -20 Td
+(Universidad Peruana Unión) Tj
+0 -20 Td
+(Escuela Profesional de Ingeniería de Sistemas) Tj
+0 -40 Td
+(ESTUDIANTE: [NOMBRE COMPLETO]) Tj
+0 -20 Td
+(CODIGO: [CODIGO ESTUDIANTE]) Tj
+0 -20 Td
+(EMPRESA: [NOMBRE EMPRESA]) Tj
+0 -20 Td
+(PERIODO TOTAL: [FECHA INICIO] - [FECHA FIN]) Tj
+0 -40 Td
+(RESUMEN EJECUTIVO:) Tj
+0 -20 Td
+([RESUMEN DE LA PRACTICA REALIZADA]) Tj
+0 -40 Td
+(OBJETIVOS CUMPLIDOS:) Tj
+0 -20 Td
+(1. [OBJETIVO 1 - DESCRIPCION]) Tj
+0 -20 Td
+(2. [OBJETIVO 2 - DESCRIPCION]) Tj
+0 -20 Td
+(3. [OBJETIVO 3 - DESCRIPCION]) Tj
+0 -40 Td
+(ACTIVIDADES PRINCIPALES:) Tj
+0 -20 Td
+(- [ACTIVIDAD 1 - DETALLE]) Tj
+0 -20 Td
+(- [ACTIVIDAD 2 - DETALLE]) Tj
+0 -20 Td
+(- [ACTIVIDAD 3 - DETALLE]) Tj
+0 -40 Td
+(CONCLUSIONES:) Tj
+0 -20 Td
+([CONCLUSIONES DE LA PRACTICA]) Tj
+0 -40 Td
+(RECOMENDACIONES:) Tj
+0 -20 Td
+([RECOMENDACIONES PARA FUTURAS PRACTICAS]) Tj
+0 -40 Td
+(FIRMA ESTUDIANTE: ________________) Tj
+0 -20 Td
+(FIRMA SUPERVISOR: ________________) Tj
+0 -20 Td
+(FECHA: ________________) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000010 00000 n 
+0000000053 00000 n 
+0000000125 00000 n 
+0000000250 00000 n 
+0000001250 00000 n 
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+1320
+%%EOF

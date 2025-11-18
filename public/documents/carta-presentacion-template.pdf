@@ -1,0 +1,105 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 1000
+>>
+stream
+BT
+/F1 12 Tf
+50 750 Td
+(CARTA DE PRESENTACION) Tj
+0 -20 Td
+(Universidad Peruana Unión) Tj
+0 -20 Td
+(Escuela Profesional de Ingeniería de Sistemas) Tj
+0 -40 Td
+(Presente.) Tj
+0 -40 Td
+(Estimado/a [NOMBRE DEL SUPERVISOR]:) Tj
+0 -40 Td
+(Por medio de la presente, me dirijo a usted para solicitar) Tj
+0 -20 Td
+(la oportunidad de realizar mi práctica pre-profesional) Tj
+0 -20 Td
+(en su empresa [NOMBRE DE LA EMPRESA].) Tj
+0 -40 Td
+(Soy estudiante de la carrera de Ingeniería de Sistemas) Tj
+0 -20 Td
+(y estoy interesado/a en realizar mi práctica en el área de) Tj
+0 -20 Td
+([ÁREA DE PRÁCTICA].) Tj
+0 -40 Td
+(La práctica tendría una duración de [DURACIÓN] meses) Tj
+0 -20 Td
+(con una carga horaria de [HORAS] horas semanales) Tj
+0 -20 Td
+(en modalidad [MODALIDAD].) Tj
+0 -40 Td
+(Agradezco de antemano su consideración y quedo) Tj
+0 -20 Td
+(a la espera de su respuesta.) Tj
+0 -40 Td
+(Atentamente,) Tj
+0 -20 Td
+([NOMBRE DEL ESTUDIANTE]) Tj
+0 -20 Td
+([CÓDIGO DE ESTUDIANTE]) Tj
+0 -20 Td
+([FECHA]) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000010 00000 n 
+0000000053 00000 n 
+0000000125 00000 n 
+0000000250 00000 n 
+0000001280 00000 n 
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+1350
+%%EOF
